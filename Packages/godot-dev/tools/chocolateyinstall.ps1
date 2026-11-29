@@ -7,11 +7,11 @@
 #$toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageName = "Godot-dev"
 # For win32
-$url = 'https://github.com/godotengine/godot-builds/releases/download/4.8-beta4/Godot_v4.8-beta4_mono_win32.exe.debugsymbols.zip'
-$checksum = '66ff25a6cba1f9a2a65623842674125db86b4edae78483403f49178af9cb0781'
+$url = 'https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_win32.exe.debugsymbols.zip'
+$checksum = '5d436bbceaeb2490e847430521a9d6866f4d505c167ac934eb6922d739716120'
 # For win64
-$url64 = 'https://github.com/godotengine/godot-builds/releases/download/4.8-beta4/Godot_v4.8-beta4_mono_win64.exe.debugsymbols.zip'
-$checksum64 = '8872d3fe3f86f6f272ecc3c2511b78ab1f1e19bf54ff0728649a0e8e14633d56'
+$url64 = 'https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_win64.exe.debugsymbols.zip'
+$checksum64 = 'c3379e06248f7b15f1e592533217128fd26c75805280b3b4cec9db0b41748aeb'
 # Define unizip location.
 $unzipLocation = Join-Path ([Environment]::GetFolderPath("LocalApplicationData")) $packageName
 
